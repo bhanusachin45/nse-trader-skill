@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Earnings reader for trader-analyst. Standard library only.
+"""Earnings reader for nse-analyst. Standard library only.
 
 Pulls a company's reported numbers from SEC's XBRL "company facts" API and
 lays out what changed, quarter by quarter: revenue, gross, operating and net

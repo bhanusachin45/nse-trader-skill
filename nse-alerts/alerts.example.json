@@ -1,0 +1,39 @@
+{
+  "rules": [
+    {
+      "id": "opening-bell",
+      "type": "opening_bell"
+    },
+    {
+      "id": "infy-plan-stop",
+      "symbol": "INFY",
+      "type": "stop",
+      "price": 1095.8,
+      "note": "plan stop: opening-range midpoint",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "infy-plan-target",
+      "symbol": "INFY",
+      "type": "target",
+      "price": 1121.9,
+      "note": "plan target: 2R (two times the risk)",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "infy-flat-by",
+      "symbol": "INFY",
+      "type": "time",
+      "at": "15:10",
+      "label": "flat by close",
+      "before_close": true,
+      "date": "2026-12-18"
+    },
+    {
+      "id": "infy-move-3",
+      "symbol": "INFY",
+      "type": "pct_move",
+      "pct": 3
+    }
+  ]
+}

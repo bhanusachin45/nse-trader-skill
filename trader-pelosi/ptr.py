@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Congress trade tracker for trader-pelosi. Standard library only.
+"""Congress trade tracker for nse-pelosi. Standard library only.
 
 Reads the House Clerk's public financial disclosure index and the Periodic
 Transaction Reports (PTRs) members of the House file when they, their spouse
